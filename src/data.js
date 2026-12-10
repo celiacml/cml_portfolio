@@ -22,7 +22,7 @@ export const about = {
   ],
 }
 
-// Ajoutez `link: 'https://github.com/celiacml/...'` sur un projet pour afficher « Code source ».
+// Ajoutez `link: 'https://github.com/celiacml/...'` sur un projet pour afficher « Code source ». 
 export const projects = [
   {
     kind: "01 · Détection d'intrusion",
